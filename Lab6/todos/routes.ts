@@ -1,7 +1,11 @@
 import * as dao from "./dao";
 
 export default function TodoRoutes(app: any) {
-  app.get("/lab6/todos", async (_req: any, res: any) => {
+  app.get("/lab6/todos", async (req: any, res: any) => {
+    if (String(req.query?.completed) === "true") {
+      res.json(await dao.findCompletedTodos());
+      return;
+    }
     res.json(await dao.findAllTodos());
   });
 
@@ -15,7 +19,13 @@ export default function TodoRoutes(app: any) {
       res.status(400).json({ message: "title is required" });
       return;
     }
-    res.json(await dao.createTodo(title));
+    const todo = await dao.createTodo(title);
+    const completed = req.body?.completed;
+    if (completed === true) {
+      res.json(await dao.updateTodo(String(todo._id), { completed: true }));
+      return;
+    }
+    res.json(todo);
   });
 
   app.put("/lab6/todos/:id", async (req: any, res: any) => {
