@@ -10,6 +10,7 @@ import AssignmentRoutes from "./Kambaz/Assignments/routes";
 import EnrollmentRoutes from "./Kambaz/Enrollments/routes";
 import "dotenv/config";
 import session from "express-session";
+import ConnectionRoutes from "./Lab6/connection";
 import TodoRoutes from "./Lab6/todos/routes";
 
 const CONNECTION_STRING = 
@@ -42,6 +43,7 @@ ModuleRoutes(app);
 AssignmentRoutes(app);
 EnrollmentRoutes(app);
 Lab5(app);
+ConnectionRoutes(app);
 TodoRoutes(app);
 Hello(app);
 app.listen(process.env.PORT || 4000);
