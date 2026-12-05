@@ -1,25 +1,29 @@
+import model from "./model";
 import { v4 as uuidv4 } from "uuid";
-export default function EnrollmentsDao(db) {
+export default function EnrollmentsDao() {
     function findEnrollmentsForUser(userId) {
-        return db.enrollments.filter((enrollment) => enrollment.user === userId);
+        return model.find({ user: userId });
     }
     function enrollUserInCourse(userId, courseId) {
-        const { enrollments } = db;
-        const existing = enrollments.find(
-            (enrollment) => enrollment.user === userId && enrollment.course === courseId
-        );
-        if (existing) return existing;
-        const newEnrollment = { _id: uuidv4(), user: userId, course: courseId };
-        enrollments.push(newEnrollment);
-        return newEnrollment;
+        return model.create({
+            user: userId,
+            course: courseId,
+            _id: `${userId}-${courseId}`,
+        });
     }
-    function unenrollUserFromCourse(userId, courseId) {
-        const { enrollments } = db;
-        const before = enrollments.length;
-        db.enrollments = enrollments.filter(
-            (enrollment) => !(enrollment.user === userId && enrollment.course === courseId)
-        );
-        return db.enrollments.length < before;
+    function unenrollUserFromCourse(user, course) {
+        return model.deleteOne({ user, course });
     }
-    return { findEnrollmentsForUser, enrollUserInCourse, unenrollUserFromCourse }
+    function unenrollAllUsersFromCourse(courseId) {
+        return model.deleteMany({ course: courseId });
+    }
+    async function findCoursesForUser(userId) {
+        const enrollments = await model.find({ user: userId }).populate("course");
+        return enrollments.map((enrollment) => enrollment.course);
+    }
+    async function findUsersForCourse(courseId) {
+        const enrollments = await model.find({ course: courseId }).populate("user");
+        return enrollments.map((enrollment) => enrollment.user);
+    }
+    return { findEnrollmentsForUser, enrollUserInCourse, unenrollUserFromCourse, unenrollAllUsersFromCourse, findCoursesForUser, findUsersForCourse, }
 }
