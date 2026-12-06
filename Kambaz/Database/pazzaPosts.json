@@ -1,0 +1,214 @@
+[
+  {
+    "_id": "pz-001",
+    "course": "RS101",
+    "author": "123",
+    "authorName": "Tony Stark",
+    "authorRole": "STUDENT",
+    "type": "QUESTION",
+    "summary": "Clarification on Lab1",
+    "details": "<p>In the anchor tag part of lab1, should the second link go in the same section as the first?</p>",
+    "folders": [
+      "hw1"
+    ],
+    "visibility": "CLASS",
+    "toInstructors": false,
+    "visibleTo": [],
+    "viewedBy": [
+      "123",
+      "234",
+      "999"
+    ],
+    "answers": [
+      {
+        "_id": "pz-001-a1",
+        "author": "999",
+        "authorName": "Nick Fury",
+        "authorRole": "ADMIN",
+        "content": "<p>Yes, put it right below the first link.</p>",
+        "createdAt": {
+          "$date": "2026-12-05T15:05:00.000Z"
+        },
+        "updatedAt": {
+          "$date": "2026-12-05T15:05:00.000Z"
+        }
+      }
+    ],
+    "followups": [
+      {
+        "_id": "pz-001-f1",
+        "parentId": null,
+        "author": "234",
+        "authorName": "Bruce Wayne",
+        "authorRole": "STUDENT",
+        "text": "Does the link text need to match the example?",
+        "resolved": false,
+        "createdAt": {
+          "$date": "2026-12-05T15:30:00.000Z"
+        },
+        "updatedAt": {
+          "$date": "2026-12-05T15:30:00.000Z"
+        }
+      },
+      {
+        "_id": "pz-001-f2",
+        "parentId": "pz-001-f1",
+        "author": "999",
+        "authorName": "Nick Fury",
+        "authorRole": "ADMIN",
+        "text": "No, any descriptive text is fine.",
+        "resolved": false,
+        "createdAt": {
+          "$date": "2026-12-05T15:45:00.000Z"
+        },
+        "updatedAt": {
+          "$date": "2026-12-05T15:45:00.000Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-12-05T14:15:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-05T14:15:00.000Z"
+    }
+  },
+  {
+    "_id": "pz-002",
+    "course": "RS101",
+    "author": "999",
+    "authorName": "Nick Fury",
+    "authorRole": "ADMIN",
+    "type": "NOTE",
+    "summary": "Office hours this week",
+    "details": "<p>I am holding office hours Thursday 10:30am-12:00pm EST.</p>",
+    "folders": [
+      "office_hours"
+    ],
+    "visibility": "CLASS",
+    "toInstructors": false,
+    "visibleTo": [],
+    "viewedBy": [
+      "999"
+    ],
+    "answers": [],
+    "followups": [],
+    "createdAt": {
+      "$date": "2026-12-04T13:56:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T13:56:00.000Z"
+    }
+  },
+  {
+    "_id": "pz-003",
+    "course": "RS101",
+    "author": "123",
+    "authorName": "Tony Stark",
+    "authorRole": "STUDENT",
+    "type": "QUESTION",
+    "summary": "Grade for Assignment 1",
+    "details": "<p>My grade shows 0%. Is that the final grade?</p>",
+    "folders": [
+      "hw1"
+    ],
+    "visibility": "USERS",
+    "toInstructors": true,
+    "visibleTo": [],
+    "viewedBy": [
+      "123"
+    ],
+    "answers": [],
+    "followups": [],
+    "createdAt": {
+      "$date": "2026-12-05T16:30:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-05T16:30:00.000Z"
+    }
+  },
+  {
+    "_id": "pz-004",
+    "course": "RS101",
+    "author": "567",
+    "authorName": "Thor Odinson",
+    "authorRole": "STUDENT",
+    "type": "NOTE",
+    "summary": "Study group Saturday",
+    "details": "<p>Library at 2pm. Invited people only.</p>",
+    "folders": [
+      "project"
+    ],
+    "visibility": "USERS",
+    "toInstructors": false,
+    "visibleTo": [
+      "123",
+      "345"
+    ],
+    "viewedBy": [
+      "567"
+    ],
+    "answers": [],
+    "followups": [],
+    "createdAt": {
+      "$date": "2026-11-27T23:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T23:00:00.000Z"
+    }
+  },
+  {
+    "_id": "pz-005",
+    "course": "RS102",
+    "author": "234",
+    "authorName": "Bruce Wayne",
+    "authorRole": "STUDENT",
+    "type": "QUESTION",
+    "summary": "Lift vs drag in the wind tunnel lab",
+    "details": "<p>Should the report include both coefficients?</p>",
+    "folders": [
+      "hw1"
+    ],
+    "visibility": "CLASS",
+    "toInstructors": false,
+    "visibleTo": [],
+    "viewedBy": [
+      "234"
+    ],
+    "answers": [],
+    "followups": [],
+    "createdAt": {
+      "$date": "2026-12-05T14:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-05T14:00:00.000Z"
+    }
+  },
+  {
+    "_id": "pz-006",
+    "course": "RS102",
+    "author": "789",
+    "authorName": "Bruce Banner",
+    "authorRole": "FACULTY",
+    "type": "NOTE",
+    "summary": "Wind tunnel booking",
+    "details": "<p>Sign up for a wind tunnel slot by Friday.</p>",
+    "folders": [
+      "logistics"
+    ],
+    "visibility": "CLASS",
+    "toInstructors": false,
+    "visibleTo": [],
+    "viewedBy": [
+      "789"
+    ],
+    "answers": [],
+    "followups": [],
+    "createdAt": {
+      "$date": "2026-12-04T18:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T18:00:00.000Z"
+    }
+  }
+]

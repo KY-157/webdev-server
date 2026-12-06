@@ -1,0 +1,332 @@
+[
+  {
+    "_id": "RS101-hw1",
+    "course": "RS101",
+    "name": "hw1",
+    "position": 0
+  },
+  {
+    "_id": "RS101-hw2",
+    "course": "RS101",
+    "name": "hw2",
+    "position": 1
+  },
+  {
+    "_id": "RS101-hw3",
+    "course": "RS101",
+    "name": "hw3",
+    "position": 2
+  },
+  {
+    "_id": "RS101-hw4",
+    "course": "RS101",
+    "name": "hw4",
+    "position": 3
+  },
+  {
+    "_id": "RS101-hw5",
+    "course": "RS101",
+    "name": "hw5",
+    "position": 4
+  },
+  {
+    "_id": "RS101-hw6",
+    "course": "RS101",
+    "name": "hw6",
+    "position": 5
+  },
+  {
+    "_id": "RS101-project",
+    "course": "RS101",
+    "name": "project",
+    "position": 6
+  },
+  {
+    "_id": "RS101-exam",
+    "course": "RS101",
+    "name": "exam",
+    "position": 7
+  },
+  {
+    "_id": "RS101-logistics",
+    "course": "RS101",
+    "name": "logistics",
+    "position": 8
+  },
+  {
+    "_id": "RS101-other",
+    "course": "RS101",
+    "name": "other",
+    "position": 9
+  },
+  {
+    "_id": "RS101-office_hours",
+    "course": "RS101",
+    "name": "office_hours",
+    "position": 10
+  },
+  {
+    "_id": "RS102-hw1",
+    "course": "RS102",
+    "name": "hw1",
+    "position": 0
+  },
+  {
+    "_id": "RS102-hw2",
+    "course": "RS102",
+    "name": "hw2",
+    "position": 1
+  },
+  {
+    "_id": "RS102-hw3",
+    "course": "RS102",
+    "name": "hw3",
+    "position": 2
+  },
+  {
+    "_id": "RS102-hw4",
+    "course": "RS102",
+    "name": "hw4",
+    "position": 3
+  },
+  {
+    "_id": "RS102-hw5",
+    "course": "RS102",
+    "name": "hw5",
+    "position": 4
+  },
+  {
+    "_id": "RS102-hw6",
+    "course": "RS102",
+    "name": "hw6",
+    "position": 5
+  },
+  {
+    "_id": "RS102-project",
+    "course": "RS102",
+    "name": "project",
+    "position": 6
+  },
+  {
+    "_id": "RS102-exam",
+    "course": "RS102",
+    "name": "exam",
+    "position": 7
+  },
+  {
+    "_id": "RS102-logistics",
+    "course": "RS102",
+    "name": "logistics",
+    "position": 8
+  },
+  {
+    "_id": "RS102-other",
+    "course": "RS102",
+    "name": "other",
+    "position": 9
+  },
+  {
+    "_id": "RS102-office_hours",
+    "course": "RS102",
+    "name": "office_hours",
+    "position": 10
+  },
+  {
+    "_id": "RS103-hw1",
+    "course": "RS103",
+    "name": "hw1",
+    "position": 0
+  },
+  {
+    "_id": "RS103-hw2",
+    "course": "RS103",
+    "name": "hw2",
+    "position": 1
+  },
+  {
+    "_id": "RS103-hw3",
+    "course": "RS103",
+    "name": "hw3",
+    "position": 2
+  },
+  {
+    "_id": "RS103-hw4",
+    "course": "RS103",
+    "name": "hw4",
+    "position": 3
+  },
+  {
+    "_id": "RS103-hw5",
+    "course": "RS103",
+    "name": "hw5",
+    "position": 4
+  },
+  {
+    "_id": "RS103-hw6",
+    "course": "RS103",
+    "name": "hw6",
+    "position": 5
+  },
+  {
+    "_id": "RS103-project",
+    "course": "RS103",
+    "name": "project",
+    "position": 6
+  },
+  {
+    "_id": "RS103-exam",
+    "course": "RS103",
+    "name": "exam",
+    "position": 7
+  },
+  {
+    "_id": "RS103-logistics",
+    "course": "RS103",
+    "name": "logistics",
+    "position": 8
+  },
+  {
+    "_id": "RS103-other",
+    "course": "RS103",
+    "name": "other",
+    "position": 9
+  },
+  {
+    "_id": "RS103-office_hours",
+    "course": "RS103",
+    "name": "office_hours",
+    "position": 10
+  },
+  {
+    "_id": "RS104-hw1",
+    "course": "RS104",
+    "name": "hw1",
+    "position": 0
+  },
+  {
+    "_id": "RS104-hw2",
+    "course": "RS104",
+    "name": "hw2",
+    "position": 1
+  },
+  {
+    "_id": "RS104-hw3",
+    "course": "RS104",
+    "name": "hw3",
+    "position": 2
+  },
+  {
+    "_id": "RS104-hw4",
+    "course": "RS104",
+    "name": "hw4",
+    "position": 3
+  },
+  {
+    "_id": "RS104-hw5",
+    "course": "RS104",
+    "name": "hw5",
+    "position": 4
+  },
+  {
+    "_id": "RS104-hw6",
+    "course": "RS104",
+    "name": "hw6",
+    "position": 5
+  },
+  {
+    "_id": "RS104-project",
+    "course": "RS104",
+    "name": "project",
+    "position": 6
+  },
+  {
+    "_id": "RS104-exam",
+    "course": "RS104",
+    "name": "exam",
+    "position": 7
+  },
+  {
+    "_id": "RS104-logistics",
+    "course": "RS104",
+    "name": "logistics",
+    "position": 8
+  },
+  {
+    "_id": "RS104-other",
+    "course": "RS104",
+    "name": "other",
+    "position": 9
+  },
+  {
+    "_id": "RS104-office_hours",
+    "course": "RS104",
+    "name": "office_hours",
+    "position": 10
+  },
+  {
+    "_id": "RS105-hw1",
+    "course": "RS105",
+    "name": "hw1",
+    "position": 0
+  },
+  {
+    "_id": "RS105-hw2",
+    "course": "RS105",
+    "name": "hw2",
+    "position": 1
+  },
+  {
+    "_id": "RS105-hw3",
+    "course": "RS105",
+    "name": "hw3",
+    "position": 2
+  },
+  {
+    "_id": "RS105-hw4",
+    "course": "RS105",
+    "name": "hw4",
+    "position": 3
+  },
+  {
+    "_id": "RS105-hw5",
+    "course": "RS105",
+    "name": "hw5",
+    "position": 4
+  },
+  {
+    "_id": "RS105-hw6",
+    "course": "RS105",
+    "name": "hw6",
+    "position": 5
+  },
+  {
+    "_id": "RS105-project",
+    "course": "RS105",
+    "name": "project",
+    "position": 6
+  },
+  {
+    "_id": "RS105-exam",
+    "course": "RS105",
+    "name": "exam",
+    "position": 7
+  },
+  {
+    "_id": "RS105-logistics",
+    "course": "RS105",
+    "name": "logistics",
+    "position": 8
+  },
+  {
+    "_id": "RS105-other",
+    "course": "RS105",
+    "name": "other",
+    "position": 9
+  },
+  {
+    "_id": "RS105-office_hours",
+    "course": "RS105",
+    "name": "office_hours",
+    "position": 10
+  }
+]

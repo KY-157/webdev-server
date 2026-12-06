@@ -12,6 +12,8 @@ import "dotenv/config";
 import session from "express-session";
 import ConnectionRoutes from "./Lab6/connection";
 import TodoRoutes from "./Lab6/todos/routes";
+import PazzaRoutes from "./Kambaz/Pazza/routes";
+import PazzaFolderRoutes from "./Kambaz/PazzaFolders/routes";
 
 const CONNECTION_STRING = 
     process.env.DATABASE_CONNECTION_STRING ||
@@ -42,6 +44,8 @@ CourseRoutes(app);
 ModuleRoutes(app);
 AssignmentRoutes(app);
 EnrollmentRoutes(app);
+PazzaRoutes(app);
+PazzaFolderRoutes(app);
 Lab5(app);
 ConnectionRoutes(app);
 TodoRoutes(app);
